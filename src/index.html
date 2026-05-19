@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <meta name="description" content="TUAI KIDS CARTOON MASTER - Bộ công cụ AI sản xuất kịch bản hoạt hình thiếu nhi Việt Nam bằng vật liệu thủ công: đất sét, rối giấy, len móc." />
+    <meta name="theme-color" content="#080705" />
+    <title>TUAI KIDS CARTOON MASTER — AI Kids Animation Suite</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Be Vietnam Pro', 'Inter', 'sans-serif'],
+              display: ['Inter', 'Be Vietnam Pro', 'sans-serif'],
+            },
+            colors: {
+              dharma: {
+                bg: '#080705',
+                surface: '#11100d',
+                card: '#1a1814',
+                panel: '#1b1814',
+                gold: '#f59e0b',
+                amber: '#fbbf24',
+                sacred: '#f97316',
+                teal: '#10b981',
+                'teal-light': '#34d399',
+                flame: '#ea580c',
+                'flame-light': '#f97316',
+                indigo: '#8b5cf6',
+                'indigo-deep': '#6d28d9',
+                text: '#f7f5f0',
+                muted: '#94a3b8',
+              }
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.6s cubic-bezier(0.22,1,0.36,1)',
+              'slide-in': 'slideIn 0.5s cubic-bezier(0.22,1,0.36,1)',
+              'sacred-glow': 'sacredGlow 2.5s ease-in-out infinite',
+              'cosmic-float': 'cosmicFloat 5s ease-in-out infinite',
+              'blur-in': 'blurIn 0.5s cubic-bezier(0.22,1,0.36,1)',
+              'mandala-spin': 'mandalaSpin 12s linear infinite',
+            },
+            keyframes: {
+              fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+              slideIn: { '0%': { opacity: '0', transform: 'translateY(12px)', filter: 'blur(4px)' }, '100%': { opacity: '1', transform: 'translateY(0)', filter: 'blur(0)' } },
+              sacredGlow: { '0%, 100%': { boxShadow: '0 0 8px rgba(249,115,22,0.15)' }, '50%': { boxShadow: '0 0 24px rgba(249,115,22,0.35)' } },
+              cosmicFloat: { '0%, 100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-6px)' } },
+              blurIn: { '0%': { opacity: '0', filter: 'blur(8px)', transform: 'scale(0.97)' }, '100%': { opacity: '1', filter: 'blur(0)', transform: 'scale(1)' } },
+              mandalaSpin: { '0%': { transform: 'rotate(0deg)' }, '100%': { transform: 'rotate(360deg)' } },
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="cosmic-particles">
+    <div id="root"></div>
+    <script type="module" src="./index.tsx"></script>
+</body>
+</html>
